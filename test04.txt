@@ -1,0 +1,57 @@
+Q1. We have created Movie App, Notes App and Carousel App
+
+1. MOVIE APP
+
+The Movie App is a simple React-based application that fetches live movie posters from the TMDB API.
+
+What i learned: learned about API calls, managing api key using .env file,
+implemented debouncing to delay filtering until user stop typing, infinite scroll, responsive grid 
+
+2. NOTES APP
+
+The Notes App is a React-based application that allows users to create, view, update, and delete personal notes.
+It uses Supabase for database management and user authentication, ensuring that users can securely access and manage
+their own notes.
+
+What I learned: CRUD Operations using supabase, DB security using (Row level security), zustand, protected routes,
+Toast Notifications, session management.
+
+3. CAROUSEL APP
+
+The Carousel App is a React-based Japan Tour image gallery that showcases travel photographs through an interactive slideshow.
+Users can navigate through images using navigation arrows, or the automatic slideshow feature.
+
+What I Learned: Third-Party Libraries, Reusable Components, Slider Features(using swiper), image styling, custom css.
+
+Q2.
+
+1. Routing
+
+2. Notification
+
+3. pagination
+
+4. Authentication system
+
+
+1.Routing
+ 
+ Routing is the process of navigating between different pages or components of a web application based on the URL,
+ without reloading the entire page in an SPA.
+
+2. Notification
+
+ A notification is a message displayed to users to inform them about successful actions, errors, warnings,
+ or important updates within a web application.
+
+3. Pagination 
+
+ Pagination is the process of dividing large amounts of data into smaller pages to improve application performance,
+ reduce loading time, and enhance user experience.
+
+4. Authentication System
+
+ An authentication system verifies the identity of users through credentials, such as email and password,
+ before allowing them to access protected resources within an application.
+
+
